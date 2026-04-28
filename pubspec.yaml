@@ -1,0 +1,68 @@
+name: asynconf
+description: "A new Flutter project."
+
+# Empêche la publication accidentelle sur pub.dev
+publish_to: 'none' # Supprime cette ligne si tu veux publier
+
+# Version de ton application
+# Format: version+build (ex: 1.0.0+1)
+version: 1.0.0+1
+
+environment:
+  # Version du SDK Dart
+  sdk: ^3.10.7
+
+# Dépendances nécessaires à ton application
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icônes style iOS
+  cupertino_icons: ^1.0.8
+
+# Dépendances pour le développement
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Bonnes pratiques de code
+  flutter_lints: ^6.0.0
+
+# Configuration spécifique à Flutter
+flutter:
+
+  # Permet d’utiliser les icônes Material Design
+  uses-material-design: true
+
+  # =========================
+  # AJOUT DES IMAGES (ASSETS)
+  # =========================
+  # Assure-toi que le dossier existe :
+  # assets/images/
+
+  assets:
+    - assets/images/
+
+  # =========================
+  # EXEMPLES (laisser commenté)
+  # =========================
+
+  # assets:
+  #   - images/a_dot_burr.jpeg
+  #   - images/a_dot_ham.jpeg
+
+  # =========================
+  # FONTS (optionnel)
+  # =========================
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
